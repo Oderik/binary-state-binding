@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Binary State Binding",
+        "data": {
+          "name": "Name",
+          "source": "Source entity",
+          "target": "Target entity",
+          "invert": "Invert state",
+          "initial_sync": "Synchronize on startup and configuration reload",
+          "enforce": "Enforce target state continuously",
+          "unavailable": "When source is unavailable or unknown"
+        }
+      }
+    },
+    "error": {
+      "same_entity": "Source and target must be different.",
+      "not_binary": "The source must have a binary state.",
+      "target_in_use": "The target is already controlled by a binding.",
+      "chained_binding": "Chained bindings are not currently supported."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure binding",
+        "data": {
+          "source": "Source entity",
+          "target": "Target entity",
+          "invert": "Invert state",
+          "initial_sync": "Synchronize on startup and configuration reload",
+          "enforce": "Enforce target state continuously",
+          "unavailable": "When source is unavailable or unknown"
+        }
+      }
+    },
+    "error": {
+      "same_entity": "Source and target must be different.",
+      "not_binary": "The source must have a binary state.",
+      "target_in_use": "The target is already controlled by a binding.",
+      "chained_binding": "Chained bindings are not currently supported."
+    }
+  },
+  "selector": {
+    "unavailable": {
+      "options": {
+        "ignore": "Keep last state",
+        "off": "Turn off",
+        "on": "Turn on"
+      }
+    }
+  }
+}

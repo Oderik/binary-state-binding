@@ -1,0 +1,14 @@
+{
+  "domain": "binary_state_binding",
+  "name": "Binary State Binding",
+  "version": "0.1.0",
+  "integration_type": "helper",
+  "config_flow": true,
+  "documentation": "https://github.com/Oderik/binary-state-binding",
+  "issue_tracker": "https://github.com/Oderik/binary-state-binding/issues",
+  "codeowners": [
+    "@Oderik"
+  ],
+  "iot_class": "local_push",
+  "requirements": []
+}

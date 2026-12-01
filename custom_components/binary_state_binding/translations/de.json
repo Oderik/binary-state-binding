@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Binäre Zustandsbindung",
+        "data": {
+          "name": "Name",
+          "source": "Quellentität",
+          "target": "Zielentität",
+          "invert": "Zustand invertieren",
+          "initial_sync": "Beim Start und Neuladen synchronisieren",
+          "enforce": "Zielzustand dauerhaft erzwingen",
+          "unavailable": "Wenn die Quelle nicht verfügbar oder unbekannt ist"
+        }
+      }
+    },
+    "error": {
+      "same_entity": "Quelle und Ziel müssen unterschiedlich sein.",
+      "not_binary": "Die Quelle muss einen binären Zustand haben.",
+      "target_in_use": "Das Ziel wird bereits von einer Bindung gesteuert.",
+      "chained_binding": "Verkettete Bindungen werden derzeit nicht unterstützt."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Bindung konfigurieren",
+        "data": {
+          "source": "Quellentität",
+          "target": "Zielentität",
+          "invert": "Zustand invertieren",
+          "initial_sync": "Beim Start und Neuladen synchronisieren",
+          "enforce": "Zielzustand dauerhaft erzwingen",
+          "unavailable": "Wenn die Quelle nicht verfügbar oder unbekannt ist"
+        }
+      }
+    },
+    "error": {
+      "same_entity": "Quelle und Ziel müssen unterschiedlich sein.",
+      "not_binary": "Die Quelle muss einen binären Zustand haben.",
+      "target_in_use": "Das Ziel wird bereits von einer Bindung gesteuert.",
+      "chained_binding": "Verkettete Bindungen werden derzeit nicht unterstützt."
+    }
+  },
+  "selector": {
+    "unavailable": {
+      "options": {
+        "ignore": "Letzten Zustand beibehalten",
+        "off": "Ausschalten",
+        "on": "Einschalten"
+      }
+    }
+  }
+}
