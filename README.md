@@ -2,6 +2,8 @@
 
 A Home Assistant helper that mirrors an entity's binary on/off state to a controllable entity. No separate automation or virtual entity is needed.
 
+This project is developed using vibe coding, with AI-assisted implementation guided by the maintainer.
+
 ## Installation
 
 In HACS, add https://github.com/Oderik/binary-state-binding as a custom repository (Integration), download it and restart Home Assistant. Alternatively copy custom_components/binary_state_binding into your configuration directory and restart.
